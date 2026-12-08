@@ -1,5 +1,5 @@
-### Work contributions
+## My work on GitHub
 
-[![Work contributions from my GitHub account](https://ghchart.rshah.org/RangelRP)](https://github.com/RangelRP)
+I use [@RangelRP](https://github.com/RangelRP) for my engineering work at Ollie Shop. This calendar shows activity from that work account.
 
-[View my work profile on GitHub](https://github.com/RangelRP)
+[![Contribution calendar for my work account, RangelRP](https://ghchart.rshah.org/RangelRP)](https://github.com/RangelRP)
